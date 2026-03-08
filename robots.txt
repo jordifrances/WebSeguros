@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# Block access to CMS or admin paths (none currently exist but included for future-proofing)
+Disallow: /admin/
+Disallow: /api/
+Disallow: /*.json$
+
+# Allow Google AdSense crawler
+User-agent: Mediapartners-Google
+Allow: /
+
+# Sitemap
+Sitemap: https://www.insurancenation.com/sitemap.xml
